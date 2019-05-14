@@ -1,4 +1,4 @@
-What is __name__ ?
+What is "__name__" ?
 
 https://thepythonguru.com/what-is-if-__name__-__main__/
 
